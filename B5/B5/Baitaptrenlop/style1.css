@@ -1,0 +1,66 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Tahoma,sans-serif;
+    background:#eef7ff;
+}
+
+.profile-card{
+    width:350px;
+    margin:50px auto;
+    padding:25px;
+    background:white;
+    border:1px solid #888;
+    border-radius:20px;
+    text-align:center;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid black;
+}
+
+.name{
+    color:black;
+    font-size:30px;
+}
+
+.job-title{
+    color:red;
+}
+
+.bio{
+    margin:15px 0;
+}
+
+.skills-title{
+    margin-top:16px;
+}
+
+.skills-list{
+    list-style:none;
+    padding:0;
+}
+
+.skills-list li{
+    display:inline-block;
+    background:#d5f5e3;
+    padding:8px 14px;
+    margin:5px;
+    border-radius:15px;
+}
+
+.contact-btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:black;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
+
+.contact-btn:hover{
+    background:brown;
+}

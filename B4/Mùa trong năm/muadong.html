@@ -1,15 +1,238 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MUA ĐÔNG</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHOP XE ĐỘ HOÀNG NGUYỄN</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+nav{
+    background:red;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.banner{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+
+.banner h2{
+    font-size:40px;
+}
+
+.banner p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+h2{
+    text-align:center;
+    margin:30px;
+}
+
+.products{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.card h3{
+    text-align:center;
+    margin:15px;
+}
+
+.price{
+    color:red;
+    font-size:25px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.card p{
+    padding:10px;
+    text-align:center;
+}
+
+button{
+    display:block;
+    margin:20px auto;
+    padding:12px 25px;
+    border:none;
+    background:red;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkred;
+}
+
+.contact{
+    width:90%;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
 </head>
-<body bgcolor="palegreen">
-    <center>
-        <h1><font color="blue">MÙA ĐÔNG</font></h1>
-        <img src="images (2).jpg" width="400" height="300">
-        <p><font color="red">Mùa đông là mùa đẹp nhất...</font></p>
-    </center>
+<body>
+
+<header>
+<h1>SHOP XE ĐỘ HOÀNG NGUYỄN</h1>
+<p>Chuyên Độ Xe Máy - Đồ Chơi Xe - Phụ Kiện Chính Hãng</p>
+</header>
+
+<nav>
+<a href="#">Trang Chủ</a>
+<a href="#">Xe Độ</a>
+<a href="#">Phụ Kiện</a>
+<a href="#">Liên Hệ</a>
+</nav>
+
+<div class="banner">
+<h2>CHÀO MỪNG ĐẾN SHOP XE ĐỘ HOÀNG NGUYỄN</h2>
+<p>Uy tín - Chất lượng - Giá tốt</p>
+</div>
+
+<h2>SẢN PHẨM NỔI BẬT</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="xe.jpg" alt="Xe của shop">
+<h3>Xe Độ Hoàng Nguyễn</h3>
+<div class="price">Liên hệ</div>
+<p>
+Chiếc xe độ của shop với nhiều phụ kiện đẹp, nhận độ theo yêu cầu.
+</p>
+<button>Liên Hệ</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80">
+<h3>Pô Độ</h3>
+<div class="price">4.500.000đ</div>
+<p>Pô độ âm thanh mạnh mẽ.</p>
+<button>Mua Ngay</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80">
+<h3>Mâm CNC</h3>
+<div class="price">8.900.000đ</div>
+<p>Mâm CNC cao cấp.</p>
+<button>Mua Ngay</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80">
+<h3>Đèn LED</h3>
+<div class="price">2.300.000đ</div>
+<p>Đèn LED siêu sáng.</p>
+<button>Mua Ngay</button>
+</div>
+
+</div>
+
+<div class="contact">
+
+<h2>THÔNG TIN LIÊN HỆ</h2>
+
+<p><b>Chủ Shop:</b> Hoàng Nguyễn</p>
+
+<p><b>Số điện thoại:</b> 0394487869</p>
+
+<p><b>Địa chỉ:</b> Liên hệ qua số điện thoại để được tư vấn.</p>
+
+<p><b>Dịch vụ:</b> Độ xe, lắp phụ kiện, sửa chữa, bảo dưỡng.</p>
+
+</div>
+
+<footer>
+
+<h2>SHOP XE ĐỘ HOÀNG NGUYỄN</h2>
+
+<p>Hotline: 0394487869</p>
+
+<p>© 2026 Bản quyền thuộc Hoàng Nguyễn.</p>
+
+</footer>
+
 </body>
 </html>
