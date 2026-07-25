@@ -1,0 +1,77 @@
+/* Thuộc tính reset trình duyệt về mặc định */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #ccc;
+    align-items: center;
+    padding: 18px 80px;
+}
+
+.nav-links ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: 600;
+    transition: ease 0.25s;
+    padding: 30px 10px;
+}
+
+.nav-links ul li {
+    list-style: none; 
+}
+
+.nav-links ul {
+    display: flex;
+    /* gap: 20px; */
+}
+
+.nav-links ul li a:hover{
+    color: #d81f33;
+    border-bottom: 2px solid #d81f33;
+}
+
+section{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.project{
+    display: flex;
+    gap: 20px;
+}
+
+.item-project{
+    width: 33.33%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.img-project{
+    width: 100%;
+    border-radius: 10px;
+    transition: ease 0.25s;
+    object-fit: contain;
+}
+
+.description{
+    font-weight: 600;
+    font-size: 20px;
+    padding: 5px;
+    cursor: pointer;
+    transition: ease 0.25s;
+}
+
+.description:hover{
+    color: #403D88;
+}
+
+.img-project:hover{
+    transform: scale(1.1);
+}

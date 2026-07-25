@@ -1,0 +1,168 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: #5C3317;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 30px;
+    margin: 10px 0 0;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+nav ul li a:hover {
+    color: #FFD700;
+}
+/* Phan 2 - Banner + Gioi Thieu */
+.banner img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+.about-content{
+    background-color: #FFF8F0;
+    padding: 40px;
+    text-align: center;
+}
+.about-content  h2{
+    color: #5C3317;
+    font-size: 28px;
+}
+.about-content .btn {
+    display: inline-block;
+    background-color: #5C3317;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: ease 0.25s;
+}
+.about-content .btn:hover {
+    color: #8B4513;
+}
+p {
+    margin: 10px 0;
+}
+/* Phần 3 - Card */
+#menu{
+    background-color: aliceblue;
+    padding: 40px;
+    text-align: center;
+}
+
+#menu h2{
+    color: red;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.menu-grid{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30ox;
+}
+
+.card{
+    width:400px;
+    border: 1px solid white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: ease 0.25s;
+}
+.card:hover{
+    transform: translateY(-Spx);
+}
+
+
+.card img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card h3{
+    padding-top: 5px;
+    margin: 0;
+}
+
+.card p{
+    color: gray;
+    font-size: 16px;
+}
+
+.price{
+    display: block;
+    color: red;
+    font-weight: 700;
+    padding: 0 15px 15px;
+    font-size: 18px
+}
+/* Phần 4 Contact */
+#contact{
+    background-color: #FFF8F0;
+    padding: 40px;
+    text-align: center;
+}
+#contact h2 {
+    color: #5C3317;
+    font-size: 28px;
+    margin: 30px;
+}
+.content-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.content-info , .content-from{
+    width: 400px;
+    text-align: left;
+}
+.content-from input, .content-from textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.content-from button{
+    background-color: #5C3317;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    width: 100%;
+    transition:  ease 0.25s;
+}
+.content-from button:hover{
+    background-color: #8B4513;
+}
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 15px;
+}
