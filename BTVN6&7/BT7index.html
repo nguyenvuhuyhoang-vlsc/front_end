@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEXBOX</title>
+    <link rel="stylesheet" href="BT7index.html">
+</head>
+<body>
+
+    <header class="header-section">
+        <div class="logo">
+            <h2>TechLearn</h2>
+        </div>
+        <nav class="nav-menu">
+            <a href="#">Trang chủ</a>
+            <a href="#content">Khóa học</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+    </header>
+
+    <main id="content" class="content-section">
+        <h2 class="section-title">Các Khóa Học Nổi Bật</h2>
+        
+        <div class="card-container">
+            <div class="card-item">
+                <h3>Lập Trình Web Cơ Bản</h3>
+                <p>Học HTML5 và CSS3 để xây dựng nền tảng giao diện web chuẩn responsive</p>
+                <button class="btn">Đăng Ký</button>
+            </div>
+
+            <div class="card-item">
+                <h3>CSS Flexbox Nâng Cao</h3>
+                <p>Nắm vững kỹ năng bố trí giao diện hiện đại với đầy đủ các thuộc tính Flexbox</p>
+                <button class="btn">Đăng Ký</button>
+            </div>
+
+
+            <div class="card-item">
+                <h3>JavaScript Thực Hành</h3>
+                <p>Tạo các tương tác động và xử lý logic cho website chuyên nghiệp</p>
+                <button class="btn">Đăng Ký</button>
+            </div>
+        </div>
+    </main>
+
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Liên Hệ Với Chúng Tôi</h2>
+        
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Thông Tin</h3>
+                <p><strong>Địa chỉ:</strong> TP. Hồ Chí Minh</p>
+                <p><strong>Hotline:</strong> 0123456789</p>
+                <p><strong>Email:</strong>vlu.edu.vn</p>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="fullname">Họ và tên:</label>
+                    <input type="text" id="fullname" placeholder="Nhập họ và tên..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Nhập email..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Nội dung:</label>
+                    <textarea id="message" rows="4" placeholder="Nhập nội dung..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Gửi Tin Nhắn</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="footer-container">
+            <p>&copy; 2026 TechLearn. Tất cả quyền được bảo lưu.</p>
+            <p>Hệ thống đào tạo Lập trình Web chuẩn Flexbox</p>
+        </div>
+    </footer>
+
+</body>
+</html>

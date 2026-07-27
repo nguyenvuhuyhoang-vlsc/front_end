@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #222;
+    padding: 15px;
+}
+
+.header-box {
+    background-color: #1a252f;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #e74c3c;
+}
+
+.brand-name {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 15px;
+}
+
+.navigation a:hover {
+    color: #e74c3c;
+}
+
+.main-content {
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.section-title {
+    margin-bottom: 20px;
+    font-size: 22px;
+    color: #1a252f;
+}
+
+.card-list {
+    display: flex;
+    gap: 15px;
+}
+
+.card-item {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    padding: 15px;
+    flex: 1;
+    border-left: 4px solid #1a252f;
+}
+
+.card-title {
+    font-size: 17px;
+    margin-bottom: 10px;
+    color: #1a252f;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.4;
+}
+
+.footer-box {
+    background-color: #f0f0f0;
+    border-top: 1px solid #cccccc;
+    padding: 20px;
+    font-size: 14px;
+}
+
+.contact-details p {
+    margin-bottom: 5px;
+}
+
+.copyright {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #bbbbbb;
+    font-style: italic;
+    color: #666666;
+}
