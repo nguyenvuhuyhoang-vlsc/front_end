@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 14 - Tính chỉ số BMI</title>
+</head>
+<body>
+    <h2>Bài 14 Tính chỉ số BMI</h2>
+    <div class="form-group">
+        <label for="chieuCao">Chiều cao (m):</label>
+        <input type="number" step="0.01" id="chieuCao" placeholder="Ví dụ: 1.70">
+    </div>
+
+    <div class="form-group">
+        <label for="canNang">Cân nặng (kg):</label>
+        <input type="number" step="0.1" id="canNang" placeholder="Ví dụ: 65">
+    </div>
+
+    <button onclick="tinhBMI()">Tính BMI</button>
+
+    <div id="ketQua" class="result"></div>
+
+    <script>
+        function tinhBMI() {
+            let h = parseFloat(document.getElementById("chieuCao").value);
+            let w = parseFloat(document.getElementById("canNang").value);
+
+           
+            if (isNaN(h) || isNaN(w) || h <= 0 || w <= 0) {
+                document.getElementById("ketQua").innerText = "Vui lòng nhập chiều cao và cân nặng hợp lệ (> 0)!";
+                return;
+            }
+            let bmi = w / (h * h);
+            let danhGia = "";
+            if (bmi < 18.5) {
+                danhGia = "Gầy";
+            } else if (bmi < 24.9) {
+                danhGia = "Bình thường";
+            } else if (bmi < 29.9) {
+                danhGia = "Thừa cân";
+            } else {
+                danhGia = "Béo phì";
+            }
+
+            document.getElementById("ketQua").innerText = "BMI: " + bmi.toFixed(2) + " - Đánh giá: " + danhGia;
+        }
+    </script>
+
+</body>
+</html>
