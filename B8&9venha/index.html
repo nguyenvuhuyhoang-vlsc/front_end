@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Portfolio & JS Apps</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">PORTFOLIO<span>.DEV</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#js-tasks">Bài tập JS</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="banner">
+    <div class="banner-content">
+      <p class="tagline">// LẬP TRÌNH VIÊN TƯƠNG LAI</p>
+      <h1>Xin chào, Tôi là <span>Nguyễn Vũ Huy Hoàng</span></h1>
+      <p>Chuyên phát triển Web, ứng dụng và giải pháp công nghệ hiện đại.</p>
+      <a href="#projects" class="btn">Xem Dự Án</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">Về <span>Bản Thân</span></h2>
+    <div class="about-container">
+      <div class="about-card">
+        <h3>Học tập & Định hướng</h3>
+        <p>Tôi là sinh viên chuyên ngành Công nghệ thông tin, đam mê xây dựng các giao diện web ấn tượng, hiện đại và tối ưu trải nghiệm người dùng.</p>
+      </div>
+      <div class="about-card">
+        <h3>Mục tiêu phát triển</h3>
+        <p>Liên tục học hỏi các công nghệ mới, rèn luyện tư duy logic, hướng tới trở thành Full-stack Developer chuyên nghiệp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2 class="section-title">Kỹ Năng <span>Chuyên Môn</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="icon">HTML5</i>
+        <h4>HTML5 & Semantics</h4>
+        <p>Xây dựng cấu trúc chuẩn SEO, chuẩn UI/UX.</p>
+      </div>
+      <div class="skill-card">
+        <i class="icon">CSS3</i>
+        <h4>CSS3 & Animations</h4>
+        <p>Bố cục Flexbox, CSS Grid & hiệu ứng mượt mà.</p>
+      </div>
+      <div class="skill-card">
+        <i class="icon">JS</i>
+        <h4>JavaScript (ES6+)</h4>
+        <p>Xử lý logic, DOM manipulation & Async code.</p>
+      </div>
+      <div class="skill-card">
+        <i class="icon">C++</i>
+        <h4>C++ Programming</h4>
+        <p>Tư duy thuật toán và giải quyết vấn đề.</p>
+      </div>
+      <div class="skill-card">
+        <i class="icon">NET</i>
+        <h4>Networking & Cisco</h4>
+        <p>Cấu hình và thiết kế mạng cơ bản.</p>
+      </div>
+      <div class="skill-card">
+        <i class="icon">GIT</i>
+        <h4>Git & GitHub</h4>
+        <p>Quản lý mã nguồn và làm việc nhóm hiệu quả.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2 class="section-title">Dự Án <span>Nổi Bật</span></h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-img">DỰ ÁN #1</div>
+        <h3>E-Commerce Cyber Platform</h3>
+        <p>Trang thương mại điện tử giao diện tương lai hỗ trợ thanh toán trực tuyến.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-img">DỰ ÁN #2</div>
+        <h3>Smart Fleet Manager</h3>
+        <p>Hệ thống quản lý và tối ưu lộ trình vận tải thông minh.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-img">DỰ ÁN #3</div>
+        <h3>Network Topology Viewer</h3>
+        <p>Ứng dụng mô phỏng và giám sát lưu lượng sơ đồ mạng nội bộ.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-img">DỰ ÁN #4</div>
+        <h3>Cyberpunk Media Editor</h3>
+        <p>Công cụ hỗ trợ xử lý và biên tập nội dung truyền thông đa phương tiện.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="js-tasks" class="section js-section">
+    <h2 class="section-title">Bài Tập <span>JavaScript Tuần 2</span></h2>
+    
+    <div class="js-container">
+      <div class="js-card" id="bg-card">
+        <h3>Bài 1: Đổi Màu Nền</h3>
+        <p>Bấm nút bên dưới để chuyển đổi màu nền ngẫu nhiên.</p>
+        <button id="btn-change-bg" class="btn-js">Đổi Màu Nền</button>
+      </div>
+
+      <div class="js-card">
+        <h3>Bài 2: Đếm Ký Tự & Từ</h3>
+        <textarea id="text-input" placeholder="Nhập văn bản vào đây..."></textarea>
+        <div class="counter-results">
+          <p>Số ký tự: <strong id="char-count">0</strong></p>
+          <p>Số từ: <strong id="word-count">0</strong></p>
+        </div>
+      </div>
+
+      <div class="js-card">
+        <h3>Bài 3: Kiểm Tra Mật Khẩu</h3>
+        <p class="hint">Yêu cầu: Ít nhất 8 ký tự, có chữ hoa, chữ thường & số.</p>
+        <div class="pwd-group">
+          <input type="password" id="pwd-input" placeholder="Nhập mật khẩu...">
+          <button id="btn-check-pwd" class="btn-js">Kiểm Tra</button>
+        </div>
+        <div id="pwd-result" class="result-box"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2 class="section-title">Liên <span>Hệ</span></h2>
+    <form class="contact-form" onsubmit="event.preventDefault();">
+      <input type="text" placeholder="Họ và tên" required>
+      <input type="email" placeholder="Email liên hệ" required>
+      <textarea placeholder="Nội dung tin nhắn..." rows="4" required></textarea>
+      <button type="submit" class="btn">Gửi Tin Nhắn</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Designed & Developed by <span>Nguyễn Vũ Huy Hoàng</span>. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
