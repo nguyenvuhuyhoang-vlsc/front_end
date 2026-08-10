@@ -1,0 +1,33 @@
+<!-- //Bai 1 -->
+def swapFirstLast(arr):
+    if len(arr) < 2:
+        return arr.copy()
+    
+    result = arr.copy()
+    result[0], result[-1] = result[-1], result[0]
+    return result
+
+<!-- //Bai 2 -->
+def findIndex(arr, target):
+    for idx, item in enumerate(arr):
+        if item == target:
+            return idx
+    return -1
+
+<!-- //Bai 3 -->
+def separateEvenOdd(arr):
+    evens = [x for x in arr if x % 2 == 0]
+    odds = [x for x in arr if x % 2 != 0]
+    return [evens, odds]
+
+<!-- //Bai 4 -->
+    def replaceValue(arr, oldValue, newValue):
+    return [newValue if item == oldValue else item for item in arr]
+
+
+<!-- //Bai 5 -->
+    def multiplyArray(arr):
+    total = 1
+    for num in arr:
+        total *= num
+    return total
